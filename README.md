@@ -96,10 +96,10 @@ Giờ tính từ lúc bắt đầu buổi. Giảng viên có thể xê dịch t�
 
 ## 1. Thông tin người nộp
 
-- Họ và tên: <!-- Điền -->
-- Mã học viên: <!-- Điền -->
-- Lớp: <!-- Điền -->
-- Bài đã chọn: <!-- Điền: "A · Keeply" / "B · Harbor Docs" / "C · Tổng đài AI đặt vé" / "D · tên sản phẩm của bạn" -->
+- Họ và tên: **Trịnh Gia Huy**
+- Mã học viên: **2A202603924**
+- Lớp: **K5-L3B**
+- Bài đã chọn: **D · ChấmNhanh — trợ lý AI chấm bài viết tiếng Anh cho trung tâm ngoại ngữ**
 
 | Trạm | Ở đâu |
 |---|---|
@@ -114,6 +114,6 @@ Giờ tính từ lúc bắt đầu buổi. Giảng viên có thể xê dịch t�
 
 <!-- Viết ở Trạm 5, sau khi đã tô màu dashboard. Mỗi dòng một câu, có số. -->
 
-- Đèn bật trước: <!-- Điền: id và tên chỉ số, đang bao nhiêu, màu gì (XANH / VÀNG / ĐỎ / XÁM) -->
-- Luật chạy đầu tiên: <!-- Điền: "Luật N", vì số nào trong Khối 2 vượt ngưỡng nào -->
-- Tôi sẽ KHÔNG: <!-- Điền: việc bạn sẽ không làm dù đèn đỏ (vế KHÔNG THÌ của luật đó) -->
+- Đèn bật trước: **L1 · Tỷ lệ kích hoạt trung tâm, giả định tháng đầu 60%, VÀNG** — đây là đèn báo sớm trước tỷ lệ giữ chân trung tâm.
+- Luật chạy đầu tiên: **Luật 1**, vì tỷ lệ kích hoạt 60% thấp hơn mức XANH 70% trong hai tuần liên tiếp.
+- Tôi sẽ KHÔNG: **Không tăng quảng cáo hoặc mở rộng thêm trung tâm khi onboarding chưa đạt; sẽ sửa quy trình kích hoạt trước.**
