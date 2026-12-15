@@ -24,5 +24,5 @@
 ### G2
 
 - Day24 ghi biên gộp cơ sở trước/đồng thời với kịch bản chia đối tác là **68,9%**; biên sau chia đối tác trong bài định giá là **55,1%**.
-- Chọn mốc xanh theo mức cơ sở đã có: `G2 xanh ≥ 55,1%`.
-- Chọn mốc đỏ thấp hơn mức cơ sở 10,1 điểm phần trăm: `55,1% − 10,1% = 45,0%`; vì vậy `G2 đỏ <45,0%`, vùng còn lại là Vàng.
+- Chọn mốc xanh theo mức cơ sở đã có: `G2 xanh >= 55.1%`.
+- Chọn mốc đỏ thấp hơn mức cơ sở 10,1 điểm phần trăm: `55.1 - 10.1 = 45.0%`; vì vậy `G2 đỏ <45.0%`, vùng còn lại là Vàng.
